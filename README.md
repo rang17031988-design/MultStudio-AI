@@ -2,30 +2,24 @@
 
 # MultStudio AI
 
-**Cut a video on your own PC. Decide which tools get to see it.**
+**Free, local video editing for Windows.** Cut an interview from a transcript, arrange clips on multiple tracks or turn a product catalogue into a batch of short videos. After setup you can edit and export offline, without an editor account, a watermark or an AI model.
 
-[Русский](README.ru.md) · [Install from source](docs/INSTALL.md) · [Make your first cut](docs/USER_GUIDE.md) · [Troubleshooting](docs/FAQ.md) · [MIT](LICENSE)
+[Русский](README.ru.md) · [Download RC4 source ZIP](https://github.com/rang17031988-design/MultStudio-AI/releases/download/v2.0.0-rc.4/MultStudioAI-Source.zip) · [Installation](docs/INSTALL.md) · [Troubleshooting](docs/FAQ.md) · [MIT](LICENSE)
 
-Arrange clips on a multitrack timeline, build a rough cut from a transcript or turn a table of products into a batch of short videos. The Windows editor works without an account, a subscription or a watermark. After setup you can edit and export offline. Adding a local model or a network service is optional.
+**RC4 is a source pre-release for Windows x64.** The ZIP includes setup scripts. A ready-to-run EXE is not included. [Release notes](https://github.com/rang17031988-design/MultStudio-AI/releases/tag/v2.0.0-rc.4) · [Checksums](https://github.com/rang17031988-design/MultStudio-AI/releases/download/v2.0.0-rc.4/SHA256SUMS.txt) · [Test coverage](docs/RC4.md)
 
-> **2.0.0rc4 · Source pre-release for Windows x64.** Start with copies of trusted clips. The basic installation needs no prebuilt MultStudio package. Computer vision needs a separate [native build](docs/BUILD-RC4.md). See [what was tested](docs/RC4.md).
+## Try it with Aurora
 
-![The editor showing four clips, the sequence preview, two video tracks and two audio tracks](docs/editor.png)
+[![Four scenes playing on the MultStudio timeline. Click to download the silent 12-second example.](docs/editor.gif)](https://github.com/rang17031988-design/MultStudio-AI/releases/download/v2.0.0-rc.4/Aurora.mp4)
 
-## From a clip to an MP4
+[Download Aurora.mp4 · 12 seconds, silent](https://github.com/rang17031988-design/MultStudio-AI/releases/download/v2.0.0-rc.4/Aurora.mp4) · [Full editor screenshot](docs/editor.png) · [How we made the example](docs/ARTWORK.md)
 
-1. Install [Python 3.14 x64](https://www.python.org/downloads/windows/), [Microsoft Visual C++ x64](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170) and [FFmpeg with FFprobe](https://ffmpeg.org/download.html) 8 or later. Make both tools available on PATH.
-2. Extract the source archive into a new writable directory. Run **Install.cmd**, review the download prompt and open **Start.cmd**. [Offline installation](docs/INSTALL.md) uses four pinned wheels.
-3. Press **Ctrl+I**. Double-click a clip to add it. Select a position on the ruler and press **Ctrl+B** to split. Use **Ctrl+Z** to undo.
-4. Save the project beside your media with **Ctrl+S**. Choose **Sequence** to preview and **Ctrl+E** to export under a fresh filename. The project stores references, so keep the original clips.
+1. [Install the editor](docs/INSTALL.md) with [Python 3.14 x64](https://www.python.org/downloads/windows/), the [Visual C++ x64 runtime](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170), Media Foundation and [FFmpeg with FFprobe](https://ffmpeg.org/download.html) 8+ on PATH. Extract the source ZIP into a new folder. Run **Install.cmd**, review the download prompt and open **Start.cmd**. Computer vision needs the separate [native build](docs/BUILD-RC4.md).
+2. Put `Aurora.mp4` in a separate project folder. Press **Ctrl+I** to import it, then double-click the clip to add it to the timeline.
+3. Select the clip, click the ruler near 6 seconds and press **Ctrl+B** to split. Undo with **Ctrl+Z**. Choose **Sequence** to preview.
+4. Save the project in the media folder with **Ctrl+S**. Press **Ctrl+E** and export as `Aurora-test.mp4`. Open the new file in another player. Look for four scenes over 12 seconds. Keep the original clip alongside your project.
 
-<details>
-<summary>Watch the four-shot Aurora sequence in the editor</summary>
-
-![Playback in the actual editor, sampled at four frames per second](docs/editor.gif)
-
-A 12-second example made from original graphics. The [artwork note](docs/ARTWORK.md) describes the footage and the captures.
-</details>
+**Did the MP4 play to the end?** [Tell us how your first export went](https://github.com/rang17031988-design/MultStudio-AI/issues/new?template=first-export.yml). If setup stopped you, the first unclear step is useful too. [Step-by-step guide](docs/USER_GUIDE.md)
 
 ## Choose a workflow
 

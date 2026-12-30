@@ -1,0 +1,34 @@
+name: "First MP4 / Первый MP4"
+description: "How did your first export go? / Как прошёл первый экспорт?"
+title: "[RC4] First export / Первый экспорт — "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This report will be public. Omit personal files, paths, full logs and keys. For a known issue, add new details to the existing thread instead.
+        Отзыв будет открытым. Не прикладывайте личные файлы, пути, журналы и ключи. Если такая проблема уже описана, дополните существующее обсуждение.
+        [Security reports / Об уязвимостях](https://github.com/rang17031988-design/MultStudio-AI/blob/main/SECURITY.md)
+  - type: dropdown
+    id: result
+    attributes:
+      label: "How far did you get? / До какого шага дошли?"
+      options:
+        - "MP4 played to the end / MP4 проигрался до конца"
+        - "Setup or launch blocked / Не удалось установить или запустить"
+        - "Import or edit blocked / Не удалось импортировать или смонтировать"
+        - "Export failed / Не удалось экспортировать"
+        - "Playback problem / Проблема с воспроизведением"
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: "Windows version and clip / Версия Windows и видео"
+      placeholder: "Windows 11 x64, Aurora.mp4"
+  - type: textarea
+    id: observation
+    attributes:
+      label: "What worked or got in the way? / Что получилось или вызвало трудности?"
+      description: "One sentence is enough. / Достаточно одного предложения."
+    validations:
+      required: true
