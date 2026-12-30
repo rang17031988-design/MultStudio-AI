@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "mode": "landscape",
+  "size": 540,
+  "srt": "lesson.srt",
+  "transition": "circleopen",
+  "overlap": 0.5,
+  "scenes": [
+    {"file": "sky/sky-2.mp4", "duration": 2},
+    {"file": "sky/sky-3.mp4", "start": 0.25, "duration": 2}
+  ]
+}

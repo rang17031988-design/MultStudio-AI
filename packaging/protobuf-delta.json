@@ -1,0 +1,38 @@
+{
+  "src/google/protobuf/descriptor.h": {
+    "original": "16a2113c9cc57a087915aba9e9ca4f649019e86553e00905dd511e50f5fdf7e2",
+    "new": "8afab5835cdce5ffca8d0467219be327d88265dbfb7bca9fb8fabd37474e8bc6"
+  },
+  "src/google/protobuf/descriptor.pb.h": {
+    "original": "caa7f9f068781d71ba2cd2e527d0e87a15e0661495a414100d37c96005edc5e0",
+    "new": "ab84384e574c88567a4b33bffcde6cbe105d2b1858f1fc492be83de88d324439"
+  },
+  "src/google/protobuf/extension_set_inl.h": {
+    "original": "f3789de71230782b4bf041fe141191aaf29fe68f990e811d8bd04a75638cd639",
+    "new": "54935d04afab2bd448d8637447fbdf3443c60f48718fed9d27b6a82515ace69f"
+  },
+  "src/google/protobuf/field_mask.pb.h": {
+    "original": "da2649fbbac084e567f554341d1d841469d11d522fc2c3f44d7fc5399439a3b3",
+    "new": "793da466bb244d43035b22be5d4e2eedff5598a829c10251238a8a3dfd8fe209"
+  },
+  "src/google/protobuf/port_def.inc": {
+    "original": "b9969c3a6d1f915833130d4fc29a06268bfd2b971e8b4d68a0247f7a31748991",
+    "new": "a0eb5b9f2f9d1c6069aff29b33fd8c2b460f75cb51de6f1efbf58dcaeec1464d"
+  },
+  "src/google/protobuf/stubs/common.h": {
+    "original": "25a89e6df0888696e272ea2fbf6be0a4fe87a70740e11fb90fc9241e09a33692",
+    "new": "a62286158956d6249c16bfbfa4aedd88bfd26b30278ef35639d6b8c586b5954e"
+  },
+  "src/google/protobuf/text_format.cc": {
+    "original": "a151142fdd782cb0a42af60c968e662d546aeb3b6d9fc95864c7b0bb108e31cf",
+    "new": "5628b0ab58c183e4e0c8a85382db7c79ce8c0e7488c562cde4da8d43918f62e0"
+  },
+  "src/google/protobuf/wire_format.cc": {
+    "original": "910bb4883f3ee72e8763c73d4a9bcd90f724b1ff2bd260eb4c036b54661525c6",
+    "new": "52d8c266a2e3e426b8afa15e7b26b36835eef730256026d0be2172dcbf6373a6"
+  },
+  "src/google/protobuf/wire_format_lite.h": {
+    "original": "9ae1d70846936924167977ff40d0b6a3bd534f866b7ff55299766e3296bc7f50",
+    "new": "b0917bc93e9c7cbc2e6109a5f3f7891ec4f6825c5e893327539e3bb4bb5949d2"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "size": 540,
+  "mode": "portrait",
+  "fit": "cover",
+  "music": "sky/wind.wav",
+  "transition": "slideleft",
+  "overlap": 0.3,
+  "scenes": [
+    {"file": "sky/sky-1.mp4", "caption": "Dawn", "x": 0.45},
+    {"file": "sky/sky-3.mp4", "caption": "Dusk", "x": 0.5}
+  ]
+}

@@ -1,0 +1,39 @@
+Qt 6.12.1 • PySide6 6.12.1 • Shiboken6 6.12.1
+
+RU. Эти компоненты используются на условиях LGPLv3 в разрешённых модулях.
+Copyright (C) The Qt Company Ltd and other contributors.
+Также действуют условия сторонних частей. Проект приложения под MIT.
+Тексты LGPLv3 и GPLv3 доступны рядом с приложением и в каталоге licenses
+дополнительного комплекта MultStudioAI-Qt-6.12.1-Sources.zip. Архив ищите
+рядом с той же версией установщика или Portable. Файл SHA256SUMS.txt внутри
+перечисляет исходники, сценарии и контрольные суммы. Сохраните оба архива.
+
+Можно изменять библиотеки LGPL и заменять их интерфейсно совместимыми
+вариантами, исследовать объединённую программу для отладки этих изменений
+и запускать её с изменёнными совместимыми библиотеками. Закройте приложение
+и работайте в отдельной копии распакованного Portable в доступной вам папке.
+В _internal/PySide6 заменяются согласованные DLL, PYD, файлы Python,
+plugins и translations. В _internal/shiboken6 находятся привязки Shiboken.
+Сохраняйте относительные пути и имена. Не заменяйте DLL в Windows.
+Проверяйте совместимость архитектуры x64, API и ABI. Замена одного файла
+более старой версией может привести к отсутствию необходимых символов.
+Сохраните исходную копию для отката. Подробнее в README.md комплекта.
+
+EN. The indicated Qt libraries, PySide6 and Shiboken6 are used under
+LGPLv3 where available. Third-party terms also apply. The application's
+own code is MIT-licensed. For licences and build inputs see the LGPLv3
+and GPLv3 texts beside the application and the accompanying archive
+MultStudioAI-Qt-6.12.1-Sources.zip for the same version. Keep both archives.
+
+You may modify the LGPL libraries and replace them with interface-compatible
+builds, reverse engineer the combined work to debug those changes, and run
+the result. Close the application and work on a separate writable copy of
+the extracted Portable folder. Replace matching DLL, PYD and Python files,
+plugins and translations in _internal/PySide6 and _internal/shiboken6.
+Preserve names, architecture, ABI, dependencies and directory structure.
+Do not replace system DLLs. A downgrade of a single DLL can lack required
+exports. Retain the original for rollback. See README.md in the archive.
+
+https://www.qt.io/development/open-source-lgpl-obligations
+https://www.gnu.org/licenses/lgpl-3.0.html
+https://www.gnu.org/licenses/gpl-3.0.html

@@ -1,0 +1,4 @@
+Copyright (c) 1998-2026 The OpenSSL Project Authors
+Copyright (c) 1995-1998 Eric A. Young, Tim J. Hudson
+
+https://github.com/openssl/openssl/tree/openssl-3.5.10

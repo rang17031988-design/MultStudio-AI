@@ -1,0 +1,69 @@
+name: "Bug report / Ошибка"
+description: "Describe a reproducible problem / Опишите воспроизводимую ошибку"
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        For vulnerabilities, follow SECURITY.md privately. Use synthetic media and remove names, full paths and credentials.
+        Для уязвимостей используйте закрытый канал из SECURITY.md. Возьмите тестовые файлы, уберите имена, полные пути и ключи.
+  - type: dropdown
+    id: package
+    attributes:
+      label: "Package / Вариант установки"
+      options:
+        - "Source / Исходный код"
+        - "Portable"
+        - "Setup / Установщик"
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: "App version, OS and language / Версия, ОС и язык"
+      placeholder: "2.0.0rc4, Windows x64, RU"
+    validations:
+      required: true
+  - type: dropdown
+    id: stage
+    attributes:
+      label: "Affected step / Где возникает ошибка"
+      options:
+        - "Startup / Запуск"
+        - "Import or project / Импорт или проект"
+        - "Editing / Монтаж"
+        - "Playback or stepping / Просмотр или покадровый шаг"
+        - "Audio or captions / Звук или титры"
+        - "Export / Экспорт"
+        - "Connections or models / Подключения или модели"
+        - "Other / Другое"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: "Steps to reproduce / Шаги для повторения"
+      description: "Use a minimal example with no private files. / Приведите короткий пример без личных файлов."
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: "Expected and actual result / Ожидание и результат"
+      description: "Include the error code if shown. / При наличии укажите код ошибки."
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: "Relevant environment / Условия проверки"
+      description: |
+        For startup, include the runtime version and whether files were replaced. For playback, describe the format, frame rate, FFmpeg version and where playback stops. Omit serial numbers and raw logs.
+        При сбое запуска укажите версию среды и заменялись ли файлы. Для просмотра укажите формат, частоту кадров, версию FFmpeg и момент остановки. Не прикладывайте серийные номера и полные журналы.
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: "Privacy / Конфиденциальность"
+      options:
+        - label: "No credentials or private data / Ключей и закрытых данных нет"
+          required: true

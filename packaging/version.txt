@@ -1,0 +1,9 @@
+VSVersionInfo(
+ ffi=FixedFileInfo(filevers=(2,0,0,16),prodvers=(2,0,0,16),mask=0x3f,flags=0x2,OS=0x40004,fileType=1,subtype=0,date=(0,0)),
+ kids=[StringFileInfo([StringTable('040904b0',[
+ StringStruct('FileDescription','MultStudio AI local video editor'),
+ StringStruct('FileVersion','2.0.0.16'),
+ StringStruct('OriginalFilename','MultStudioAI.exe'),
+ StringStruct('ProductName','MultStudio AI'),
+ StringStruct('ProductVersion','2.0.0 RC 4')
+ ])]),VarFileInfo([VarStruct('Translation',[1033,1200])])])

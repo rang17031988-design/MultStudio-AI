@@ -1,0 +1,32 @@
+[
+  [
+    "python-3.14.11-amd64.zip",
+    "https://www.python.org/ftp/python/3.14.11/python-3.14.11-amd64.zip",
+    "3cc72b5a42e613a1927f9fcf8c595760164fb488ec86db37bda4d6c6f0e75d6e"
+  ],
+  [
+    "numpy-2.6.0-cp314-cp314-win_amd64.whl",
+    "https://files.pythonhosted.org/packages/48/1d/aeee1f52708337ff427aefb5b69e9eb32f78c03cae4bfdaa6c3740fe0d0a/numpy-2.6.0-cp314-cp314-win_amd64.whl",
+    "5b527e3b2b601d6c9cd38ff18bdc06c8a78f22d79f2c691044d0e21302c57774"
+  ],
+  [
+    "ninja-1.13.2-py3-none-win_amd64.whl",
+    "https://files.pythonhosted.org/packages/3f/dd/3766b5f4d32e8a9b97d195496b0b01fbbe2e1a41669dab0cd6492a6ce199/ninja-1.13.2-py3-none-win_amd64.whl",
+    "1293f4078278b70d0ee4b6cc8f3a9e030656c9b2f59909970343c4fe76070118"
+  ],
+  [
+    "cmake-4.5.2-py3-none-win_amd64.whl",
+    "https://files.pythonhosted.org/packages/2c/ce/475f5b71b30c31072d2ad0740fac7a34c9971e94aea4ee9bf64813dba7ad/cmake-4.5.2-py3-none-win_amd64.whl",
+    "e09c9d6a270c6c2dbf3cc281003c2e9b99d6675a17256b6ea8bbf27be88c88e4"
+  ],
+  [
+    "opencv_python_headless-4.14.0.94.tar.gz",
+    "https://files.pythonhosted.org/packages/67/8a/51ff1c6287be0b6cd3070cf095875da4ff7d6eda38507e6ada5608786a78/opencv_python_headless-4.14.0.94.tar.gz",
+    "4afa2ea1214453648be88259f035712454faa9039b686de7753569ba8eec1577"
+  ],
+  [
+    "llvm-mingw-20261215-ucrt-x86_64.zip",
+    "https://github.com/mstorsjo/llvm-mingw/releases/download/20261215/llvm-mingw-20261215-ucrt-x86_64.zip",
+    "3a8a99a53ba23f48e8f9c41214e3170a97aeb1b0b7d9dd2eb4e2c514669a2797"
+  ]
+]

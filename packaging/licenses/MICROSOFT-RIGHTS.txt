@@ -1,0 +1,70 @@
+Условия для компонентов Microsoft в сборке Windows
+Microsoft components in the Windows build
+
+RU
+
+Этот раздел касается только распространяемого объектного кода Microsoft
+(Microsoft Distributable Code), в том числе встроенного при компоновке
+бинарной версии CPython для Windows. Авторские права на него принадлежат
+Microsoft Corporation. См. также раздел о Microsoft в Python-LICENSE.txt.
+
+Используя соответствующий код Microsoft и при его дальнейшей передаче,
+получатель соглашается соблюдать следующие условия в применимых пределах.
+
+• Сохранять уведомления об авторских правах, патентах и товарных знаках.
+• Не использовать обозначения Microsoft в названии приложения или так,
+  чтобы создавалось впечатление его выпуска или одобрения Microsoft.
+• Передавать компоненты Microsoft только на законном основании, в разрешённой
+  объектной форме, в составе приложения с собственной существенной
+  функциональностью для допустимой платформы Microsoft.
+• Не включать этот код в незаконные, вредоносные или вводящие в заблуждение
+  программы. Не распространять предварительные версии компонентов Microsoft.
+• Не подчинять код Microsoft условиям, требующим выдачи прав на его исходный
+  код или принудительного перелицензирования.
+• При дальнейшем распространении обеспечить согласие распространителей
+  и внешних пользователей на условия, защищающие этот код в объёме
+  не меньшем, чем применимые лицензионные условия Microsoft.
+
+Этот текст не предоставляет отдельного права на передачу распространяемого
+пакета Microsoft Visual C++ или извлечённых из него DLL. При необходимости
+установите поддерживаемый пакет x64 из официального источника Microsoft.
+Права по MIT, LGPL, GPL, PSF и другим лицензиям на самостоятельные части
+приложения сохраняются, включая модификацию и замену совместимых библиотек
+LGPL и обратную разработку для отладки этих изменений. Обязательные права
+пользователя по применимому законодательству сохраняются.
+
+EN
+
+This section applies only to Microsoft Distributable Code, including object
+code linked into the Windows binaries of CPython. Copyright in that code
+belongs to Microsoft Corporation. See also the Microsoft section in
+Python-LICENSE.txt.
+
+For the use and onward distribution of the relevant Microsoft code,
+the recipient agrees to the following conditions where applicable.
+
+• Preserve copyright, trademark and patent notices.
+• Do not use Microsoft marks in an application name or imply that Microsoft
+  provides or endorses the application.
+• Distribute Microsoft components only with the necessary rights, in the
+  permitted object form as part of an application adding substantial primary
+  functionality for an eligible Microsoft platform.
+• Do not include Microsoft code in unlawful, harmful or deceptive software.
+  Do not distribute prerelease Microsoft components.
+• Do not subject Microsoft code to terms requiring disclosure of its source
+  code or compulsory relicensing.
+• For further distribution, obtain the agreement of distributors and
+  external users to terms affording that Microsoft code protection at least
+  equivalent to the applicable Microsoft licence terms.
+
+This text does not grant separate rights to distribute a Microsoft Visual C++
+Redistributable package or its extracted DLLs. If required, install the
+supported x64 package from Microsoft. Rights under MIT, LGPL, GPL, PSF and
+other licences on separate parts remain in force, including modification and
+replacement of compatible LGPL libraries and reverse engineering to debug
+those changes. Mandatory rights under applicable law remain unaffected.
+
+https://visualstudio.microsoft.com/license-terms/
+https://learn.microsoft.com/en-us/cpp/windows/redistributing-visual-cpp-files
+https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist
+https://aka.ms/vc14/vc_redist.x64.exe

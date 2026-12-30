@@ -1,0 +1,2 @@
+# Windows x64, CPython 3.14. Build the OpenCV binding following docs/BUILD-RC4.md.
+-r requirements-windows-314.lock

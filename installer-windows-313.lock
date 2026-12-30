@@ -1,0 +1,4 @@
+# CPython 3.13 for 64-bit Windows. Install with --only-binary=:all: --require-hashes.
+# Build machine tools. Keep these out of the application runtime.
+# https://pypi.org/project/pip/26.3.1/   pip-26.3.1-py3-none-any.whl
+pip==26.3.1 --hash=sha256:5a08f47025d7d2502ca1434017098ba9ad26ab253cbfde8065aa4accc0d22afb

@@ -1,0 +1,35 @@
+MultStudio AI 2.0 RC 3
+Copyright (c) 2026 MultStudio contributors. MIT applies to the project's own code.
+Условия MIT относятся к собственному коду проекта. Сторонние компоненты сохраняют свои лицензии.
+
+The Windows package dynamically uses unmodified Qt, PySide6 and Shiboken 6.12.1 under LGPLv3.
+Recipients may replace compatible libraries and reverse engineer for debugging their modifications.
+Provide the companion sources, licence texts and instructions alongside any distribution.
+Приложите исходники зависимостей Qt и инструкции замены. Права на замену совместимых библиотек
+и обратную разработку для отладки собственных изменений сохраняются.
+
+OpenCV 4.14.0 (Apache-2.0). Changes in modules/calib3d/src/stereo_geom.cpp and
+modules/python/src2/cv2.cpp add #include <iterator> for this toolchain. Generated path strings
+are normalised in the local build. The Windows package also changes two NumPy import names.
+Изменены два включения заголовков OpenCV, строки каталога сборки и ссылки на среду исполнения
+в двух расширениях NumPy. Тексты и точные изменения приведены в notices и документации сборки.
+See LICENSE, THIRD_PARTY_NOTICES.md, LICENSE_AUDIT.md and docs/DISTRIBUTION.md.
+The Windows package includes additional texts in notices/ and at the archive root.
+No external model weights, user API keys or FFmpeg tools are included.
+
+The OpenCV subtree now builds against a trimmed Protobuf 3.19.6 (BSD-3-Clause).
+Eight updated files are identified by packaging/protobuf-delta.json. The vendor
+text_format.cc retains OpenCV's custom parser. Only two comments changed
+in that file upstream. The licence for historical Protobuf 3.19.1 is identical
+to that of 3.19.6. Only the latter is built into this Windows release.
+The engine verifies the size and SHA-256 of the exact ONNX buffer used by OpenCV.
+
+В состав OpenCV входит сокращённый Protobuf 3.19.6 под BSD-3-Clause. Заменены
+восемь файлов. В text_format.cc сохранены доработки OpenCV. В этом файле
+между исходными выпусками Protobuf различаются только два комментария.
+Текст лицензии прежней версии 3.19.1 совпадает с текущей версией 3.19.6.
+В Windows-сборке используется только 3.19.6. В ONNX поступают именно те байты,
+которые прошли проверку размера и SHA-256.
+
+Qt translation catalogs / Переводы Qt 6.12.1 — BSD-3-Clause.
+Qt-6.12.1-translations-BSD-3-Clause.txt

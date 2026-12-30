@@ -1,0 +1,12 @@
+# CPython 3.13 for 64-bit Windows. Install with --only-binary=:all: --require-hashes.
+# Runtime dependencies only. Optional tools and build dependencies are separate.
+# https://pypi.org/project/PySide6-Essentials/6.12.1/   pyside6_essentials-6.12.1-cp310-abi3-win_amd64.whl
+PySide6-Essentials==6.12.1 --hash=sha256:b5b31abbf2d5c64e8b756d81b198744ef62b0a3c47f0e33ca87523fdd369a9ea
+# https://pypi.org/project/PySide6-Addons/6.12.1/   pyside6_addons-6.12.1-cp310-abi3-win_amd64.whl
+PySide6-Addons==6.12.1 --hash=sha256:14c5264550e47d0a0647cee989bb1568021c37c8cec976c39a492a14e9ca2bb7
+# https://pypi.org/project/shiboken6/6.12.1/   shiboken6-6.12.1-cp310-abi3-win_amd64.whl
+shiboken6==6.12.1 --hash=sha256:2f1946526681a6b18c5cb9bc3dd40c30d1eb1e074d5ae092ab05ecdd9b50b8ff
+# https://pypi.org/project/numpy/2.2.6/   numpy-2.2.6-cp313-cp313-win_amd64.whl
+numpy==2.2.6 --hash=sha256:b0544343a702fa80c95ad5d3d608ea3599dd54d4632df855e4c8d24eb6ecfa1c
+# https://pypi.org/project/opencv-python-headless/4.14.0.94/   opencv_python_headless-4.14.0.94-cp37-abi3-win_amd64.whl
+opencv-python-headless==4.14.0.94 --hash=sha256:cbed65415b8f6a9541c705afe3e64795840524d0ff3bc58f507826284a1dc64b

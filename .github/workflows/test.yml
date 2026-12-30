@@ -1,0 +1,30 @@
+name: Public repository checks
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  portable-rules:
+    if: github.event.repository.private == false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    env:
+      PYTHONUTF8: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      QT_QPA_PLATFORM: offscreen
+    steps:
+      - name: Read repository at the selected revision
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+        with:
+          persist-credentials: false
+      - name: Check syntax and local documentation links
+        run: |
+          python3 -m compileall -q multstudio tests tooling packaging
+          python3 tooling/check_docs.py
+      - name: Run standard-library tests without media downloads
+        run: |
+          python3 -m unittest discover -s tests -p test_ai.py -k Rules -v
+          python3 -m unittest discover -s tests -p test_recovery3.py -v
+          python3 -m unittest discover -s tests -p test_catalog3.py -v
+          python3 -m unittest discover -s tests -p test_alpha3.py -v
+          python3 -m unittest discover -s tests -p test_admission3.py -v

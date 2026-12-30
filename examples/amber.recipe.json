@@ -1,0 +1,10 @@
+{
+    "api": 1,
+    "name": "Amber • Soft contrast",
+    "permissions": ["video", "transition", "export"],
+    "settings": {
+        "video": {"look": "cinema", "warmth": 0.18, "saturation": 0.95},
+        "transition": {"transition": "fade", "fade": 0.35},
+        "export": {"format": "mp4", "codec": "h264", "mbps": 6}
+    }
+}
